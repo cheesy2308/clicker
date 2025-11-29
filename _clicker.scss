@@ -1,0 +1,26 @@
+$width: 300px;
+
+.clickercat {
+    margin-left: -150px;
+    width: 300px;
+    border-radius: 40px;
+    z-index: 10;
+  }
+  .clickercat:hover {
+    cursor: pointer;
+  }
+  .clickercat:active {
+    margin: 50px 0 -100px -150px;
+    /* margin-bottom: -100px;
+    margin-top: 50px; */
+    width: width * 0,1;
+  }
+  
+    .shop{
+        display: flex;
+        flex-direction: row;
+    }
+  button {
+    background-color: rgb(5, 39, 5);
+    color: burlywood;
+  }

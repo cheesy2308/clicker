@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="hamster combat" content="width=device-width, initial-scale=1.0">
+    <title>hamster combat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="flex-center">
+    <header>
+        <ul>
+            <div>
+                <button  onclick="register()" >Регистрация</button>
+                <button  onclick="log()">Вход</button>
+            </div>
+        </ul>
+    </header>
+
+    <div class="registration">
+        <div class="reg_itm">
+            <input class="username" placeholder="Введите логин" type="text">
+            <input class="userpassword" placeholder="Введите пароль" type="password">
+            <input class="userPhone" placeholder="+7" type="tel">
+            <button class="reg" onclick="RegUser()">Зарегаться</button>
+            <button class="log" onclick="logUser()">Вход</button>
+        </div>
+        <span class="Close" onclick="Close()">✕</span>
+    </div>
+
+
+
+
+    <div class="title flex-center">
+        <h1>DON'T CLICK</h1>
+        <div id="ProgressLiga"></div>
+        <h3>please...</h3>
+        <h2>counter: <span id="count">0</span>😿</h2>
+    </div>
+
+    <div class="clickercat" onclick="GetCoin()" id="clickercat">
+        <img src="c:\Users\Максим Киселёв\Downloads\7bdcb5f4-a60b-49d3-8dcc-7f58f9eb165b_removalai_preview.png" alt="click on me">
+    </div>
+    <div class="fon">
+        <img src="c:\Users\Максим Киселёв\Downloads\4e72ba41-a619-41fb-9220-83b61f493b82_removalai_preview.png" alt="">
+    </div>
+    <!-- <div class="shop">
+        <Button><img src="c:\Users\Максим Киселёв\Downloads\bcf4f7ce-c5b9-44e9-9869-0396d1570708_removalai_preview.png" alt=""></Button>
+    </div> -->
+    <div class="shop">
+        <div onclick="ClickPowerUp()"><button>click power</button><span id="power">100</span></div>
+        <div onclick="Buydouble()"><button>double click</button><span id="double">1000</span></div>
+        <div onclick="Autopower()"><button>Auto power</button><span id="AutoClickPower">500</span></div>
+        <div onclick="BuyAuto()"><button>autoclicker</button><span id="Auto">20000</span></div>
+
+    </div>
+
+    <script src="script.js"></script>
+    <script src="reg.js"></script>
+</body>
+</html>

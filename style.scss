@@ -1,0 +1,48 @@
+@import 'clicker';
+@import 'reset';
+
+.flex-center{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+body{
+    background-color: rgb(13, 44, 19);
+    color: rgb(233, 198, 122);
+}
+.clickercat{
+    margin-left: -150px;
+    width: 300px;
+    border-radius: 40px;
+    z-index: 10;
+    &:hover{
+        cursor: pointer;
+    }
+    &:active{
+        margin: 50px 0 -100px -150px;
+        /* margin-bottom: -100px;
+        margin-top: 50px; */
+        width: 280px;
+    }
+}
+/* .shop{
+    margin-left: -1300px;
+    margin-top: -310px;
+} */
+button{
+    background-color: rgb(5, 39, 5);
+    color: burlywood;
+}
+
+.Close {
+  position: absolute;
+  right: 5%;
+  top: 5%;
+  font-size: 30px;
+
+  &:hover{
+    cursor: pointer;
+  }
+}
+
